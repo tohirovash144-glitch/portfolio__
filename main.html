@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Hello I am Shaxrizoda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-1: #ffb6d9;
+      --accent-1: #ec4899;
+      --accent-2: #f472b6;
+      --card: rgba(255, 255, 255, 0.1);
+      --text: #2d0d20;
+      --muted: #5f3754;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color: var(--text);
+      padding: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: 
+        linear-gradient(rgba(255, 182, 217, 0.4), rgba(255, 182, 217, 0.4)),
+        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 980px;
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: 18px;
+      box-shadow: 0 8px 40px rgba(236, 72, 153, 0.4);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(20px);
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 360px;
+      gap: 28px;
+      padding: 36px;
+    }
+
+    .name {
+      font-size: clamp(28px, 4.2vw, 44px);
+      font-weight: 800;
+      margin: 0 0 8px 0;
+    }
+
+    .tag {
+      background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+      --webkit-background-clip: text;
+      color: transparent;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin: 8px 0 18px 0;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .btn {
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn.primary {
+      background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+      color: white;
+    }
+
+    .about {
+      background: var(--card);
+      padding: 14px;
+      border-radius: 12px;
+      margin-top: 18px;
+    }
+
+    .about h3 {
+      margin: 0 0 8px 0;
+    }
+
+    .about p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .proj {
+      background: rgba(255, 255, 255, 0.3);
+      padding: 12px;
+      border-radius: 10px;
+    }
+
+    .proj h4 {
+      margin: 0 0 6px 0;
+    }
+
+    .proj p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .side {
+      padding: 18px;
+    }
+
+    .avatar {
+      width: 100%;
+      height: 220px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--muted);
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .meta {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .chip {
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.3);
+      font-weight: 600;
+    }
+
+    .foot {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    @media (max-width: 880px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .projects {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="content">
+      <div>
+        <h1 class="name">Hello I am Shaxrizoda <span class="tag">(me)</span></h1>
+        <div class="subtitle">
+          I am Shaxrizoda Tohirova. I am 15 years old (17.06.2010). 📍 Uzbekistan, Khorezm district. I am interested in IT and English. 💖
+        </div>
+
+        <div class="buttons">
+          <button class="btn primary">More information</button>
+          <button class="btn">About me</button>
+        </div>
+
+        <div class="about">
+          <h3>My skills 📚</h3>
+          <p>HTML — middle</p>
+          <p>CSS — middle</p>
+          <p>Python — few</p>
+        </div>
+
+        <div class="projects">
+          <div class="proj"><h4>Project One</h4><p>This is my first project.</p></div>
+          <div class="proj"><h4>Project Two</h4><p>This is my second project.</p></div>
+        </div>
+      </div>
+
+      <aside class="side">
+        <div class="avatar">Avatar</div>
+        <div class="meta">
+          <span class="chip">tohirovashaxrizoda771@gmail.com</span>
+          <span class="chip">tohirovash144-glitch</span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="foot">© <span id="year"></span> Shaxrizoda — Portfolio</div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
